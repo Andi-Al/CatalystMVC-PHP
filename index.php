@@ -35,7 +35,7 @@ require_once 'core/functions.php';
 
 // Set base path untuk subdirectory
 // Ubah sesuai nama folder project kamu
-setBasePath('/CatalystMVC/PHP');
+setBasePath('/CatalystMVC-PHP/');
 
 // Autoload controllers & models
 spl_autoload_register(function (string $class): void {
